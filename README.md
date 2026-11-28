@@ -2,7 +2,7 @@
 
 A simple drawing app for Android phones and tablets, built entirely in Kotlin with Jetpack Compose. No XML layouts, no custom `View`, no `invalidate()`.
 
-**Demo video:** _add your YouTube link here_
+**Demo video:** https://youtu.be/npr0ysn_XPs
 
 ## Features
 
